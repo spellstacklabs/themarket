@@ -1,0 +1,6 @@
+{
+  "name": "The Market — by Jessica Farms",
+  "description": "A vibrant digital tabletop board game where competing farmers market vendors buy inventory, upgrade booths, fulfill wholesale deals, weather market mayhem, and compete for the highest net profit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
